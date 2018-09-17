@@ -12,4 +12,4 @@ Travis
 - signup for a Travis account
 - link with Github and select a repo to run with Travis
 - Travis will run its build checks every time there is a push to Github
-- You can then automatically deploy to your production environment (Heroku for this project)  - refer back to the [Heroku wiki](https://github.com/paddlr/paddkr/wiki/Heroku)
+- You can then automatically deploy to your production environment (Heroku for this project)  - refer back to the [Heroku wiki](https://github.com/paddlr/paddlr/wiki/Heroku)
